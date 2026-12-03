@@ -1,9 +1,7 @@
 node_modules/
 dist/
-
-.local-face/
 .env
 .env.*
-!.env.example
-*.sqlite
-*.sqlite-*
+*.local
+.DS_Store
+*.log
